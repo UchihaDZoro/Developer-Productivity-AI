@@ -88,6 +88,3 @@ super-dad/
 - Linting with Ruff (Python) and ESLint (TypeScript)
 - Pre-commit hooks for automated quality checks
 
-## License
-
-[License information to be added]
