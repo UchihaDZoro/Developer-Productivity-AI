@@ -1,0 +1,4 @@
+# file: C:\Users\Uchiha_D_Zoro\Desktop\AWS\backend\src\core\llm.py
+# hypothesis_version: 6.151.9
+
+[0.7, 1.0, 60.0, 2000, 'AuthenticationError', 'Authorization', 'Content-Type', 'GeminiProvider', 'InvalidRequestError', 'LLMConfig', 'LLMError', 'LLMProvider', 'LLMProviderFactory', 'Message', 'MessageRole', 'OpenAIProvider', 'RateLimitError', 'application/json', 'assistant', 'candidates', 'choices', 'content', 'contents', 'data', 'embedding', 'function', 'gemini', 'gemini-pro', 'generationConfig', 'generationConfig.', 'get_default_provider', 'gpt-4', 'input', 'maxOutputTokens', 'max_retries', 'max_tokens', 'message', 'messages', 'model', 'models/embedding-001', 'name', 'openai', 'parts', 'prompt', 'retry_delay', 'role', 'system', 'temperature', 'text', 'timeout', 'tool', 'tool_call_id', 'tool_calls', 'user', 'values']
